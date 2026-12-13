@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/device",
-  "version": "1.2.394",
+  "version": "1.2.395",
   "main": "./src/index.mjs",
   "type": "module",
   "types": "./device.d.mts",
